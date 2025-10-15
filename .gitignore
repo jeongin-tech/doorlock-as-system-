@@ -1,0 +1,29 @@
+# 데이터베이스 (배포 시 자동 생성됨)
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 업로드 파일 (배포 시 문제 발생 가능)
+uploads/
+
+# 환경 설정
+.env
+.venv
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
